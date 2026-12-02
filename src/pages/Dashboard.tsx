@@ -1,5 +1,7 @@
 
 import StatCard from "../components/dashboard/StatCard";
+import EnrollmentChart from "../components/dashboard/EnrollmentChart";
+import ParticipantStatusChart from "../components/dashboard/ParticipantStatusChart";
 import "./Dashboard.css";
 
 function Dashboard() {
@@ -29,6 +31,10 @@ function Dashboard() {
           value="7"
           description="Successfully completed"
         />
+      </div>
+      <div className="dashboard-charts">
+        <EnrollmentChart />
+        <ParticipantStatusChart />
       </div>
     </div>
   );
