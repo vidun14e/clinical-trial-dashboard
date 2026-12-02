@@ -66,3 +66,36 @@
   background-color: #fef3c7;
   color: #d97706;
 }
+
+.participant-search {
+  width: 280px;
+  padding: 10px 12px;
+  margin: 16px 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+}
+
+.participant-search:focus {
+  border-color: #7c3aed;
+}
+
+.status-filter {
+  padding: 10px 12px;
+  margin: 16px 0 16px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13px;
+  background-color: #ffffff;
+  color: #334155;
+  cursor: pointer;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row:hover {
+  background-color: #f8fafc;
+}
