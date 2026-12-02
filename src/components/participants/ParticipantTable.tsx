@@ -9,10 +9,11 @@ function ParticipantTable() {
   const [status, setStatus] = useState("All Statuses");
   const [selectedParticipant, setSelectedParticipant] = useState<Participant | null>(null);
   const [participantList, setParticipantList] = useState(participants);
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  const [isLoading, setIsLoading] = useState(false);
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  const [error, setError] = useState(false);
+  // const [isLoading, setIsLoading] = useState(false);
+  // const [error, setError] = useState(false);
+
+  const isLoading = false;
+  const error = false;
 
 const updateParticipantStatus = (newStatus: Participant["status"]) => {
   if (!selectedParticipant) {
