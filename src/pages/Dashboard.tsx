@@ -2,6 +2,7 @@
 import StatCard from "../components/dashboard/StatCard";
 import EnrollmentChart from "../components/dashboard/EnrollmentChart";
 import ParticipantStatusChart from "../components/dashboard/ParticipantStatusChart";
+import ParticipantTable from "../components/participants/ParticipantTable";
 import "./Dashboard.css";
 
 function Dashboard() {
@@ -36,6 +37,7 @@ function Dashboard() {
         <EnrollmentChart />
         <ParticipantStatusChart />
       </div>
+      <ParticipantTable />
     </div>
   );
 }
