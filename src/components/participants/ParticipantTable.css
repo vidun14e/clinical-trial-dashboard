@@ -100,6 +100,17 @@
   background-color: #f8fafc;
 }
 
+.table-message {
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.error-message {
+  color: #dc2626;
+}
+
 @media (max-width: 650px) {
   .participant-table {
     padding: 16px;

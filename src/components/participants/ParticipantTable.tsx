@@ -9,6 +9,8 @@ function ParticipantTable() {
   const [status, setStatus] = useState("All Statuses");
   const [selectedParticipant, setSelectedParticipant] = useState<Participant | null>(null);
   const [participantList, setParticipantList] = useState(participants);
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState(false);
 
 const updateParticipantStatus = (newStatus: Participant["status"]) => {
   if (!selectedParticipant) {
@@ -68,6 +70,15 @@ const updateParticipantStatus = (newStatus: Participant["status"]) => {
         </select>
       </div>
 
+      {isLoading ? (
+        <div className="table-message">
+          Loading participants...
+        </div>
+      ) : error ? (
+        <div className="table-message error-message">
+          Something went wrong. Please try again.
+        </div>
+      ) : (
       <table>
         <thead>
           <tr>
@@ -107,6 +118,7 @@ const updateParticipantStatus = (newStatus: Participant["status"]) => {
           )}
         </tbody>
       </table>
+    )}
     </div>
     {selectedParticipant && (
       <ParticipantDetails
