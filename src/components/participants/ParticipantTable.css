@@ -99,3 +99,22 @@
 .clickable-row:hover {
   background-color: #f8fafc;
 }
+
+@media (max-width: 650px) {
+  .participant-table {
+    padding: 16px;
+  }
+
+  .participant-table table {
+    min-width: 650px;
+  }
+
+  .participant-search {
+    width: 100%;
+    margin: 12px 0;
+  }
+
+  .status-filter {
+    margin: 8px 0 12px;
+  }
+}

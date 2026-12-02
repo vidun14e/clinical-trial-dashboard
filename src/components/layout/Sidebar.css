@@ -1,12 +1,15 @@
-
 .sidebar {
   width: 250px;
   height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
   display: flex;
   flex-direction: column;
   background-color: #ffffff;
   border-right: 1px solid #e2e8f0;
   padding: 20px 16px;
+  overflow-y: auto;
 }
 
 .sidebar-brand {
@@ -70,4 +73,36 @@
 
 .sidebar-bottom {
   margin-top: auto;
+}
+
+@media (max-width: 650px) {
+ .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    overflow-y: visible;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 16px;
+  }
+
+  .sidebar-navigation {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sidebar-heading {
+    display: none;
+  }
+
+  .navigation-item {
+    margin-bottom: 0;
+    padding: 10px;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
 }
